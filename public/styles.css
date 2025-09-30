@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik&display=swap');
+
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: #fff0f5; /* light pink background */
+    color: #2e7d32; /* deep green text */
+    text-align: center;
+    padding: 50px;
+    margin: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: #fce4ec; /* lighter pink container */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(46, 125, 50, 0.2); /* greenish shadow */
+    border: 2px solid #c8e6c9; /* soft green border */
+}
+
+h1 {
+    color: #c2185b; /* rich pink heading */
+}
+
+p {
+    color: #388e3c; /* medium green text */
+    font-size: 1.1rem;
+}
+
+input {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #c2185b; /* pink border */
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-family: 'Rubik', sans-serif;
+    font-size: 1rem;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #81c784; /* light green button */
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Rubik', sans-serif;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #66bb6a; /* darker green on hover */
+}
